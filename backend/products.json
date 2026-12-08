@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "category": "CPU",
+    "name": "Ryzen 5 5600",
+    "price": 6800,
+    "stock": 14
+  },
+  {
+    "id": 2,
+    "category": "CPU",
+    "name": "Core i5-14400F",
+    "price": 11900,
+    "stock": 10
+  },
+  {
+    "id": 3,
+    "category": "CPU",
+    "name": "Ryzen 7 7800X3D",
+    "price": 22500,
+    "stock": 8
+  },
+  {
+    "id": 4,
+    "category": "CPU",
+    "name": "Ryzen 9 7950X3D",
+    "price": 34500,
+    "stock": 4
+  },
+  {
+    "id": 5,
+    "category": "Motherboard",
+    "name": "A520M-A Pro",
+    "price": 3650,
+    "stock": 15
+  },
+  {
+    "id": 6,
+    "category": "Motherboard",
+    "name": "B650M WiFi",
+    "price": 9500,
+    "stock": 10
+  },
+  {
+    "id": 7,
+    "category": "Motherboard",
+    "name": "Z790 Gaming WiFi",
+    "price": 14800,
+    "stock": 6
+  },
+  {
+    "id": 8,
+    "category": "Motherboard",
+    "name": "X670E Carbon WiFi",
+    "price": 26500,
+    "stock": 3
+  },
+  {
+    "id": 9,
+    "category": "RAM",
+    "name": "16GB DDR4 3200MHz Kit",
+    "price": 2150,
+    "stock": 20
+  },
+  {
+    "id": 10,
+    "category": "RAM",
+    "name": "32GB DDR4 3600MHz Kit",
+    "price": 3950,
+    "stock": 12
+  },
+  {
+    "id": 11,
+    "category": "RAM",
+    "name": "32GB DDR5 Kit",
+    "price": 6850,
+    "stock": 15
+  },
+  {
+    "id": 12,
+    "category": "RAM",
+    "name": "64GB DDR5 6000MHz Kit",
+    "price": 13200,
+    "stock": 5
+  },
+  {
+    "id": 13,
+    "category": "SSD",
+    "name": "512GB NVMe Gen3 SSD",
+    "price": 2050,
+    "stock": 18
+  },
+  {
+    "id": 14,
+    "category": "SSD",
+    "name": "1TB NVMe SSD",
+    "price": 4200,
+    "stock": 20
+  },
+  {
+    "id": 15,
+    "category": "SSD",
+    "name": "2TB NVMe Gen4 SSD",
+    "price": 7600,
+    "stock": 9
+  },
+  {
+    "id": 16,
+    "category": "SSD",
+    "name": "4TB NVMe Gen4 SSD",
+    "price": 14900,
+    "stock": 4
+  },
+  {
+    "id": 17,
+    "category": "Fan",
+    "name": "120mm Basic Case Fan",
+    "price": 350,
+    "stock": 30
+  },
+  {
+    "id": 18,
+    "category": "Fan",
+    "name": "120mm ARGB PWM Fan (3-Pack)",
+    "price": 1450,
+    "stock": 12
+  },
+  {
+    "id": 19,
+    "category": "Fan",
+    "name": "Tower Air Cooler Dual Fan",
+    "price": 2350,
+    "stock": 10
+  },
+  {
+    "id": 20,
+    "category": "Fan",
+    "name": "360mm AIO Liquid Cooler",
+    "price": 6900,
+    "stock": 6
+  },
+  {
+    "id": 21,
+    "category": "GPU",
+    "name": "GTX 1660 Super",
+    "price": 10500,
+    "stock": 9
+  },
+  {
+    "id": 22,
+    "category": "GPU",
+    "name": "RTX 4070 Super",
+    "price": 36900,
+    "stock": 5
+  },
+  {
+    "id": 23,
+    "category": "PSU",
+    "name": "550W Bronze PSU",
+    "price": 2650,
+    "stock": 16
+  },
+  {
+    "id": 24,
+    "category": "PSU",
+    "name": "750W Gold PSU",
+    "price": 5400,
+    "stock": 12
+  }
+]

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gastos Na Naman PC Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="store-header">
+        <h1>Gastos Na Naman PC Shop</h1>
+        <p>8% discount for orders ₱25,000 and up + 12% VAT.</p>
+    </header>
+
+    <main class="main-layout">
+        <section class="parts-section">
+            <div class="parts-toolbar">
+                <h2>PC Parts</h2>
+                <input type="text" id="search-input" placeholder="Search part name (e.g. Ryzen, DDR5)..." oninput="showParts()">
+            </div>
+
+            <div id="category-filters" class="category-filters">
+                <button class="filter-btn active" onclick="setCategory('All', this)">All</button>
+                <button class="filter-btn" onclick="setCategory('CPU', this)">CPU</button>
+                <button class="filter-btn" onclick="setCategory('Motherboard', this)">Motherboard</button>
+                <button class="filter-btn" onclick="setCategory('RAM', this)">RAM</button>
+                <button class="filter-btn" onclick="setCategory('SSD', this)">SSD</button>
+                <button class="filter-btn" onclick="setCategory('Fan', this)">Fan</button>
+                <button class="filter-btn" onclick="setCategory('GPU', this)">GPU</button>
+                <button class="filter-btn" onclick="setCategory('PSU', this)">PSU</button>
+            </div>
+
+            <div id="parts-list" class="parts-grid"></div>
+        </section>
+
+        <aside class="sidebar-panel">
+            <div class="cart-box">
+                <h2>Cart</h2>
+                <div id="cart-items">Empty cart.</div>
+                <div id="cart-estimate" class="cart-estimate"></div>
+                <button id="checkout-btn" onclick="doCheckout()" disabled>Checkout</button>
+                <div id="message-box"></div>
+            </div>
+
+            <div id="receipt-box" class="receipt-box" style="display: none;">
+                <div class="receipt-header">
+                    <h2>Receipt</h2>
+                    <button class="clear-receipt-btn" onclick="clearReceipt()">Clear</button>
+                </div>
+                <p>Subtotal: ₱<span id="r-subtotal">0.00</span></p>
+                <p>Discount (8%): -₱<span id="r-discount">0.00</span></p>
+                <p>VAT (12%): ₱<span id="r-vat">0.00</span></p>
+                <p class="receipt-total">Total: ₱<span id="r-total">0.00</span></p>
+            </div>
+        </aside>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
